@@ -3,14 +3,14 @@
 ### 1. Data Upload
 
 #### Using Example Data
-You can bypass the detailed data upload options by selecting the option to use the demo dataset on the “Data Upload” page and clicking the “prepare example data” button. Using example data will set up all data levels to allow you to explore `SQuAPP`’s functionalities. You can view the uploaded data on the app or check the [raw](https://github.com/LangeLab/SQuAPP/tree/main/data/raw/) and [prepared](https://github.com/LangeLab/SQuAPP/tree/main/data/prepared/) files on the Github page.
+You can bypass the detailed data upload options by selecting the option to use the demo dataset in the “Data Upload” page and clicking the “prepare example data” button. The example data of `SQuAPP` is contains protein, phosphorylation and N termini level data comparing primary leukemic cells with matched patient-derived xenografts<sup><b>[1](#Bibliography)</b></sup>. Using the example data will set up all data levels to allow you to explore `SQuAPP`’s functionalities. You can view the uploaded data on the app or check the [raw](https://github.com/LangeLab/SQuAPP/tree/main/data/raw/) and [prepared](https://github.com/LangeLab/SQuAPP/tree/main/data/prepared/) files on the Github page.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LangeLab/SQuAPP/main/png/001_UseExampleData.png" width="80%">
 </p>
 
 #### Using Your Data
-To process your data using `SQuAPP`, provide comma and tab-separated text or excel files as input. The abundance data for protein, peptide, termini and PTM level information must be uploaded as separate files on the data upload page. The core file for a `SQuAPP` analysis is the **metadata file**, which contains the experimental design details. To ensure all relevant information is captured in the metadata file, it should be prepared using the format described in the demo dataset.
+To process your data using `SQuAPP`, provide comma and tab-separated text files or excel files as input. The abundance data for protein, peptide, termini and PTM level information must be uploaded as separate files on the data upload page. The core file for a `SQuAPP` analysis is the **metadata file**, which contains the experimental design details. To ensure all relevant information is captured in the metadata file, it should be prepared using the format described in the demo dataset.
 
 **UniProt Reference Proteome Fasta:**
 
@@ -38,7 +38,7 @@ Upload experiment files after the reference proteome are loaded and configured. 
 
 > **Metadata is required for SQuAPP**
 
-The metadata specifies unique sample IDs, common IDs for a replica sample, and experiment grouping variables. The sample IDs must match the column names containing the abundance data in the individual data files (protein, termini, peptide and other PTMs). One or several grouping variables are defined by providing a grouping variable name as a column header (e.g. ‘timepoint’) and the association of each sample with one or more groups (e.g. "0hr" or "1hr" or "6hr"). In the analysis, a replica is used to evaluate the data quality and can be averaged to obtain one robust data point per condition.
+The metadata specifies unique sample IDs, common IDs for a replica sample, and experiment grouping variables. The sample IDs must match the column names containing the abundance data in the individual data files (protein, termini, peptide and other PTMs). One or several grouping variables are defined by providing a grouping variable name as a column header (e.g. ‘timepoint’) and the association of each sample with one or more groups (e.g. "0hr," "1hr," or "6hr"). In the analysis, a replica is used to evaluate the data quality and can be averaged to obtain one robust data point per condition.
 
 To upload the metadata, first switch on the “Upload metadata” option, which will open the metadata upload preferences. Select the metadata file from its location using the “Browse…” option. Next, select a method in which the data is separated - if the extension of the file is `.xlsx` select excel, if `.tsv` or `.txt` select  tab, and finally if `.csv` select comma option. You can preview the uploaded data by clicking “Preview metadata” to see if the data is uploaded without any mistakes.   
 
@@ -163,7 +163,7 @@ PTM data is cleaned and prepared the same way as the termini data level. `SQuAPP
 
 > **Requires at least termini or PTM data to be loaded to the app!**
 
-Termini or PTM data can be further annotated to derive the sequence context of the modification site. In the current version, the annotation tool expands the initial annotation applied when preparing the uploaded data by including specific modification sites and modification-specific sequence windows. The annotation is used for protein domain and circular network summary plots. The expanded annotated version of termini or ptm data can also be downloaded for use in external applications, such as in RoLiM **(1)**.
+Termini or PTM data can be further annotated to derive the sequence context of the modification site. In the current version, the annotation tool expands the initial annotation applied when preparing the uploaded data by including specific modification sites and modification-specific sequence windows. The annotation is used for protein domain and circular network summary plots. The expanded annotated version of termini or ptm data can also be downloaded for use in external applications, such as in RoLiM <sup><b>[2](#Bibliography)</b></sup>.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LangeLab/SQuAPP/main/png/013_DataAnnotation.png" width="80%">
@@ -201,6 +201,7 @@ The “Keep as protein data” switch becomes available when the data is calcula
 
 ---
 
-**Bibliography**
+<p align="center"><b>Bibliography</b></p>
 
-1. [Smith TG, Uzozie AC, Chen S, Lange PF. Robust unsupervised deconvolution of linear motifs characterizes 68 protein modifications at proteome scale. Sci Rep. 2021 Nov 18;11(1):22490.](https://www.nature.com/articles/s41598-021-01971-3)
+1. [Uzozie AC, Ergin EK, Rolf N, Tsui J, Lorentzian A, Weng SSH, et al. PDX models reflect the proteome landscape of pediatric acute lymphoblastic leukemia but divert in select pathways. J Exp Clin Cancer Res. 2021;40:96.](https://jeccr.biomedcentral.com/articles/10.1186/s13046-021-01835-8)
+2. [Smith TG, Uzozie AC, Chen S, Lange PF. Robust unsupervised deconvolution of linear motifs characterizes 68 protein modifications at proteome scale. Sci Rep. 2021;11:22490.](https://www.nature.com/articles/s41598-021-01971-3)
