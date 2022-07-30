@@ -1,4 +1,5 @@
-## Welcome to Wiki Page of `SQuAPP` *Version 0.27*
+## Welcome to Wiki Page of `SQuAPP` *Version 0.28*
+
 **S**imple **Qu**antitative **A**nalysis of **P**eptides and **P**roteins (`SQuAPP`) is a workflow-based web application built on R-Shiny to enable rapid high-level analysis of quantitative proteomics data. `SQuAPP` provides streamlined and straightforward access to many aspects of typical downstream analysis done with quantitative proteomics data. `SQuAPP` facilitates combined statistical analysis of multiple levels of proteomics data, including peptide, protein, post-translational modifications and termini modification, and allows for visual comparisons using a variety of plots and table formats.
 
 Mandatory quality control and conscious pre-processing early in the workflow ensure that only robust data are quantitatively evaluated and visualized. The processed datasets can be downloaded for further custom analysis, and the comprehensive report supports record keeping and allows for easy sharing with colleagues and collaborators.
@@ -46,6 +47,14 @@ Or you can directly submit an issue on `SQuAPP`'s [GitHub page](https://github.c
 ---
 
 #### Change Log
+<details>
+  <summary> <b>Version 0.28</b> - August 1st 2022 </summary>
+    <ul>
+      <li> Various bug fixes </li>
+      <li> Updated tutorials with more references, links, descriptions </li>
+      <li> Fixed logical mistake in the custom imputation </li>
+    </ul>
+</details>
 <details>
   <summary> <b>Version 0.27</b> - December 13th 2021 </summary>
     <ul>
